@@ -1,0 +1,1 @@
+For demonstration purposes we created a local (Windows) RDF triple store using [GraphDB](http://graphdb.ontotext.com/).
