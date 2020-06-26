@@ -6,5 +6,5 @@
   * [Conceptual model]
   * [Semantic model]
 * [FAIR distributions](https://github.com/mibopenscience/FAIR-body-composition/wiki/Distributions)
-  * [UvA/HvA figshare]
-  * [Triple store]
+  * [UvA/HvA figshare](https://github.com/mibopenscience/FAIR-body-composition/wiki/UvA-HvA-figshare)
+  * [Triple store](https://github.com/mibopenscience/FAIR-body-composition/wiki/Triple-store)
