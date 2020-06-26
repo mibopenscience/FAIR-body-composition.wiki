@@ -1,4 +1,4 @@
-* Home(https://github.com/mibopenscience/FAIR-body-composition/wiki)
+* [Home](https://github.com/mibopenscience/FAIR-body-composition/wiki)
 * [Modeling process](https://github.com/mibopenscience/FAIR-body-composition/wiki/Modelling-proces)
   * [The original dataset](https://github.com/mibopenscience/FAIR-body-composition/wiki/Original-dataset)
   * [List of ontologies used](https://github.com/mibopenscience/FAIR-body-composition/wiki/Ontologies-used)
