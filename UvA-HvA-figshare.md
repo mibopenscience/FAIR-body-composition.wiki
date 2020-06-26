@@ -1,0 +1,1 @@
+We use the institutional version of Figshare called [UvA/HvA figshare](https://uvaauas.figshare.com/auas) to archive the original dataset and the accompanying RDF-representation. UvA/HvA figshare provides a DOI and the standard metadata scheme Dublin Core to describe the dataset.
